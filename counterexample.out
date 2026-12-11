@@ -1,0 +1,7 @@
+MST
+8 2
+X Y 4
+Y Z 4
+DIJKSTRA
+5 1
+X Z
