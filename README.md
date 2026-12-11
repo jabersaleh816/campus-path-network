@@ -13,7 +13,7 @@ C++17 project that computes, on the same undirected weighted campus graph:
 
 ## Git repository
 
-* **GitHub**: https://github.com/yourusername/campus-path-network
+* **GitHub**: https://github.com/jabersaleh816/campus-path-network
 * **Commit**: ea6e63b7fe60d546c1d516fe0a3b872647f9b9de
 
 ## Files
